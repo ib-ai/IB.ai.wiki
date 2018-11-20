@@ -1,7 +1,7 @@
 ### Sidebar
 
 * Introduction
-* Contributing
+* [Contributing](https://github.com/vardy/IB.ai/wiki/Contributing)
 * Documentation
   * Database
   * Version Control
