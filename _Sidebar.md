@@ -1,9 +1,7 @@
 ### Sidebar
 
-* [Home](https://github.com/vardy/IB.ai/wiki)
-* Introduction
-* [Contributing](https://github.com/vardy/IB.ai/wiki/Contributing)
-* Documentation
-  * Database
-  * Version Control
-  * Commands
+* [Home](https://github.com/ib-ai/IB.ai/wiki)
+* [Contributing](https://github.com/ib-ai/IB.ai/blob/master/CONTRIBUTING.md)
+* [Development](https://github.com/ib-ai/IB.ai/wiki/Development)
+* Features
+  * Punishments
