@@ -63,3 +63,14 @@ context.reply(Localiser.__(context, "feedback.thankUser",
         commandContext.getMember().getUser().isBot() ? "are" : "are not"
 ));
 ```
+
+or...
+```json
+{
+    "userID": "Your user ID is: {0}.",
+}
+```
+
+```java
+context.reply(Localiser.__(context, "feedback.userID", context.getMember().getUser().getId()));
+```
