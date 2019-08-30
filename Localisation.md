@@ -2,6 +2,8 @@ Localisation simply refers to the process of translating text within an applicat
 
 # Usage
 
+## Basics
+
 To reference the main 'localiser' method (`public static String __(CommandContext commandContext, String key, String... variables)`), you should use `Localiser.__(context, "key.key", ...)`.
 
 Currently we may have a command that replies to the user with "Consider it done.", like so:
@@ -47,7 +49,7 @@ If the user has Spanish as their preference, 'Considérelo hecho' would be sent 
 
 The idea is that all Strings that are user-facing (including those in embedded messages) should at least be localised to English and found within the json files.
 
-# Complexity
+## Complexity
 
 Some strings may have variables inside of them. These are slightly more complicated. For example, `Thank you, Pants, you are not a bot.` would look like this:
 ```json
