@@ -1,6 +1,13 @@
 Localisation simply refers to the process of translating text within an application to that of a user's preferred language. In IB.ai we achieve that with the `localiser` package, located at `/bot/src/main/java/com/ibdiscord/localisation`.
 
-# Usage
+# Process for adding a new language.
+
+1. Duplicate the 'en' (English) directory.
+2. Rename it to the new language
+3. Add the language to the `available_languages.json` file
+4. Start translating line-by-line. Leave all English translations in place until a suitable foreign translation has been made
+
+# Usage in-code
 
 ## Basics
 
@@ -76,10 +83,3 @@ or...
 ```java
 context.reply(Localiser.__(context, "feedback.userID", context.getMember().getUser().getId()));
 ```
-
-# Process for adding a new language.
-
-1. Duplicate the 'en' (English) directory.
-2. Rename it to the new language
-3. Add the language to the `available_languages.json` file
-4. Start translating line-by-line. Leave all English translations in place until a suitable foreign translation has been made
