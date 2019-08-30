@@ -76,3 +76,10 @@ or...
 ```java
 context.reply(Localiser.__(context, "feedback.userID", context.getMember().getUser().getId()));
 ```
+
+# Process for adding a new language.
+
+1. Duplicate the 'en' (English) directory.
+2. Rename it to the new language
+3. Add the language to the `available_languages.json` file
+4. Start translating line-by-line. Leave all English translations in place until a suitable foreign translation has been made
