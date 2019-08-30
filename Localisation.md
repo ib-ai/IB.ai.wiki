@@ -1,4 +1,4 @@
-Localisation simply refers to the process of translating text within an application to that of a user's preferred language. In IB.ai we achieve that with the `localiser` package, located at `/bot/src/main/java/com/ibdiscord/localisation`.
+Localisation simply refers to the process of translating text within an application to that of a user's preferred language. In IB.ai we achieve that with the `localiser` package, located at `/bot/src/main/java/com/ibdiscord/localisation`. The lang directory is located at `/bot/docker/lang/`
 
 # Process for adding a new language.
 
