@@ -2,7 +2,7 @@ Localisation simply refers to the process of translating text within an applicat
 
 # Process for adding a new language.
 
-1. Duplicate the 'en' (English) directory, from `/bot/docker/lang/`
+1. Duplicate the 'en' (English) directory, from `/lang/`
 2. Rename it to the new language
 3. Add the language to the `available_languages.json` file
 4. Start translating line-by-line. Leave all English translations in place until a suitable foreign translation has been made
