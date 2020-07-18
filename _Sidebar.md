@@ -1,6 +1,6 @@
 ### Sidebar
 
-* [Home](https://github.com/ib-ai/IB.ai/wiki)
-* [Contributing](https://github.com/ib-ai/IB.ai/blob/master/CONTRIBUTING.md)
-* [Development](https://github.com/ib-ai/IB.ai/wiki/Development)
-* [Localisation](https://github.com/ib-ai/IB.ai/wiki/Localisation)
+* [Quick Start Guide](https://github.com/ib-ai/IB.ai/wiki)
+  * [For User](https://github.com/ib-ai/IB.ai/wiki/User-Guide)
+  * [For Contributors](https://github.com/ib-ai/IB.ai/wiki/Developer-Guide)
+* Features
