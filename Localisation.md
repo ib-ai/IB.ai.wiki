@@ -1,4 +1,4 @@
-Localisation simply refers to the process of translating text within an application to that of a user's preferred language. In IB.ai we achieve that with the `localiser` package, located at `/bot/src/main/java/com/ibdiscord/localisation`. The lang directory is located at `/bot/docker/lang/`.
+Localisation simply refers to the process of translating text within an application to that of a user's preferred language. In IB.ai we achieve that with the `i18n` package, located at `/src/main/java/com/ibdiscord/i18n`. The lang directory is located at `/lang/`.
 
 # Process for adding a new language.
 
@@ -11,16 +11,16 @@ Localisation simply refers to the process of translating text within an applicat
 
 ## Basics
 
-To reference the main 'localiser' method (`public static String __(CommandContext commandContext, String key, String... variables)`), you should use `Localiser.__(context, "key.key", ...)`.
+To reference the main 'localiser' method (`public String translate(CommandContext context, String key, Object... format)`), you should use `LocaliserHandler.INSTANCE.translate(CommandContext context, String key, Object... format)`.
 
-Currently we may have a command that replies to the user with "Consider it done.", like so:
+This is often not needed as the CommandContext has many helper methods that make using translations easy.
 ```java
-context.reply("Consider it done");
+// Without i18n.
+context.replyRaw("Consider it done");
 ```
-
-Using a localiser it may look like:
 ```java
-context.reply(Localiser.__(context, "feedback.done"));
+// With i18n.
+context.reply("success.done");
 ```
 
 What this is doing internally is:
@@ -67,10 +67,10 @@ Some strings may have variables inside of them. These are slightly more complica
 
 This example is a little contrived, but would look like this:
 ```java
-context.reply(Localiser.__(context, "feedback.thankUser", 
+context.reply("feedback.thankUser", 
         context.getMember().getUser().getName(), 
         commandContext.getMember().getUser().isBot() ? "are" : "are not"
-));
+);
 ```
 
 or...
@@ -81,5 +81,5 @@ or...
 ```
 
 ```java
-context.reply(Localiser.__(context, "feedback.userID", context.getMember().getUser().getId()));
+context.reply("feedback.userID", context.getMember().getUser().getId());
 ```
