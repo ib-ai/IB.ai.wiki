@@ -1,3 +1,9 @@
 # IB.ai
 
-Hello and welcome to the IB.ai wiki! Please use the sidebar to navigate different aspects of the wiki. If you feel as if the content of the wiki is insufficient, please do not refrain from expanding upon it.
+Hello and welcome to the IB.ai wiki!
+The wiki is separated into two parts.
+The first part is the feature/command reference, aimed at users of IB.ai.
+The second part is the development reference, aimed at future and current IB.ai contributors.
+
+- If you are a user and you would like to know how to use the bot please click [this](https://github.com/ib-ai/IB.ai/wiki/User-Guide).
+- If you are a developer/translator interested in contributing to the project please click [this](https://github.com/ib-ai/IB.ai/wiki/Developer-Guide).
