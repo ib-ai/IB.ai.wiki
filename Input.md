@@ -44,3 +44,12 @@ Time | Notation
 7 weeks and 4 days | 7w4d
 3 hours, 2 minutes and 1 second | 3h2m1s
 
+## Regex (Regular Expression)
+Some commands require [regular expressions](https://www.regular-expressions.info/). 
+Because of this, some characters may be special characters (i.e. `?`) and need to be escaped.
+
+Correct usage: `&tag create "\?luar" "Love you Arraying"`
+
+Incorrect usage: `&tag create "?luar" "Love you Arraying"`
+
+The latter will treat the ? as the regex character, which will result in the tag not being triggered as the name is invalid regex.
