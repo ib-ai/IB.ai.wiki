@@ -45,6 +45,8 @@ Time | Notation
 3 hours, 2 minutes and 1 second | 3h2m1s
 
 ## Regex (Regular Expression)
+*Usually denoted as `regex`.*
+
 Some commands require [regular expressions](https://www.regular-expressions.info/). 
 Because of this, some characters may be special characters (i.e. `?`) and need to be escaped.
 
