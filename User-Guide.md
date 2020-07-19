@@ -19,3 +19,5 @@ A little bit of semantics. IB.ai is broken down into "features". A feature is so
 
 ## Command List
 All commands except eval are listed below:
+
+* [tag](https://github.com/ib-ai/IB.ai/wiki/Tags#command)
